@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "planName": "Starter",
+    "price": 9,
+    "currency": "USD",
+    "billingCycle": "monthly",
+    "tagline": "Everything you need to get started",
+    "description": "Ideal for individuals and early-stage users who want essential tools to launch, manage, and track their projects efficiently.",
+    "features": [
+      "Up to 5 active projects",
+      "Standard performance analytics",
+      "Email support (48-hour response time)",
+      "Community access",
+      "Secure cloud storage"
+    ],
+    "limitations": ["No team collaboration", "Limited customization options"],
+    "ctaText": "Start Free Trial",
+    "isPopular": false
+  },
+  {
+    "id": 2,
+    "planName": "Professional",
+    "price": 19,
+    "currency": "USD",
+    "billingCycle": "monthly",
+    "tagline": "Most popular plan for professionals",
+    "description": "Designed for professionals and small teams who need advanced features, deeper insights, and faster support to scale their work.",
+    "features": [
+      "Unlimited projects",
+      "Advanced analytics and reports",
+      "Priority email support (12-hour response time)",
+      "Team collaboration (up to 10 members)",
+      "Custom branding",
+      "Automated backups"
+    ],
+    "limitations": ["team collaboration", "Limited customization options"],
+    "ctaText": "Get Started",
+    "isPopular": true
+  },
+  {
+    "id": 3,
+    "planName": "Enterprise",
+    "price": 30,
+    "currency": "USD",
+    "billingCycle": "custom",
+    "tagline": "Custom solutions for large organizations",
+    "description": "Built for enterprises that require maximum scalability, security, and dedicated support with fully customized solutions.",
+    "features": [
+      "All Professional features included",
+      "Unlimited projects and team members",
+      "Dedicated account manager",
+      "24/7 priority support",
+      "Custom integrations and API access",
+      "Enterprise-grade security and compliance",
+      "Service Level Agreement (SLA)"
+    ],
+    "limitations": ["team collaboration", "Unlimited customization options"],
+    "ctaText": "Contact Sales",
+    "isPopular": false
+  }
+]
